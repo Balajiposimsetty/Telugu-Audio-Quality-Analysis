@@ -1,10 +1,10 @@
-# Telugu-Audio-Quality-Analysis
+# Telugu Audio Quality Analysis
 
 ## Project Overview
 
-This project demonstrates the evaluation of Telugu audio recordings based on audio quality, speech clarity, and transcript accuracy.
+This project demonstrates the evaluation of Telugu audio recordings based on speech clarity, background noise, volume, distortion, completeness, and transcript accuracy.
 
-Five Telugu audio recordings are used for evaluation. Each recording is compared against its corresponding reference transcript to identify possible audio and transcription issues.
+Five Telugu audio recordings are used to evaluate different aspects of audio recording quality. Each recording is compared with its corresponding reference transcript.
 
 ## Project Objectives
 
@@ -30,16 +30,26 @@ The recordings are evaluated using the following parameters:
 ## Project Structure
 
 - `Audio-samples/` – Contains the five Telugu audio recordings.
-- `Assessment/` – Contains the Excel assessment sheet with evaluation results.
-- `Reference-Transcripts.docx` – Contains the corresponding reference transcripts.
+- `Telugu-Audio-Quality-Assessment.xlsx` – Contains the recording-wise quality assessment, ratings, and observations.
+- `Transcript of dialogues.docx` – Contains the reference transcripts corresponding to the five audio recordings.
 
 ## Assessment Methodology
 
 Each recording is evaluated individually using the defined quality criteria.
 
-The spoken content is compared with its reference transcript to identify missing words, incorrect words, or other transcription differences.
+The spoken content is compared with its corresponding reference transcript to identify missing words, incorrect words, or other transcription differences.
 
 The observations and ratings are documented in the Excel assessment sheet.
+
+## Rating Scale
+
+- **Speech Clarity:** Excellent / Good / Average / Poor
+- **Background Noise:** None / Low / Moderate / High
+- **Volume:** Very Low / Low / Appropriate / High / Very High
+- **Distortion:** None / Minor / Moderate / Severe
+- **Completeness:** Complete / Partially Complete / Incomplete
+- **Transcript Accuracy:** 100% Accurate / Minor Errors / Major Errors / Incorrect
+- **Overall Assessment:** Excellent / Good / Average / Poor
 
 ## Tools Used
 
@@ -50,5 +60,4 @@ The observations and ratings are documented in the Excel assessment sheet.
 
 ## Project Outcome
 
-This project demonstrates practical skills in Telugu audio quality evaluation, speech assessment, transcript comparison, and structured documentation.
-
+This project demonstrates practical skills in Telugu audio quality evaluation, speech assessment, transcript comparison, identifying audio issues, and structured documentation.
